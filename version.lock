@@ -1,0 +1,28 @@
+{
+  "buildHash": "ffc233226c434f4745293d6efe2e1e52",
+  "jsApi": {
+    "apiInstances": [],
+    "apiAliases": {},
+    "apiInterfaces": {},
+    "apiNames": {
+      "reportAsyncWithHandler": "(Functor m, Eq a, Show a, Show b) => (Failure -> AssertionError) -> (b -> Whim a) -> String -> m #[b, a] -> m (Wish TestResult TestResult)",
+      "failWithHandler": "(Functor m, Eq a, Show a, Show b) => (Failure -> a) -> (b -> Whim {}) -> String -> m #[b, a] -> m (Wish TestResult TestResult)",
+      "asyncReportWithHandler": "(Show a, Show b, Eq b, Functor m) => (Failure -> AssertionError) -> (a -> Whim b) -> String -> m #[a, b] -> m (Wish TestResult TestResult)",
+      "failable": "(Functor m, Show a) => (a -> Whim b) -> String -> m #[a, Failure] -> m (Wish TestResult TestResult)"
+    },
+    "apiTypes": {}
+  },
+  "llvmApi": {
+    "apiInstances": [],
+    "apiAliases": {},
+    "apiInterfaces": {},
+    "apiNames": {
+      "reportAsyncWithHandler": "(Functor m, Eq a, Show a, Show b) => (Failure -> AssertionError) -> (b -> Whim a) -> String -> m #[b, a] -> m (Wish TestResult TestResult)",
+      "failWithHandler": "(Functor m, Eq a, Show a, Show b) => (Failure -> a) -> (b -> Whim {}) -> String -> m #[b, a] -> m (Wish TestResult TestResult)",
+      "asyncReportWithHandler": "(Show a, Show b, Eq b, Functor m) => (Failure -> AssertionError) -> (a -> Whim b) -> String -> m #[a, b] -> m (Wish TestResult TestResult)",
+      "failable": "(Functor m, Show a) => (a -> Whim b) -> String -> m #[a, Failure] -> m (Wish TestResult TestResult)"
+    },
+    "apiTypes": {}
+  },
+  "versionHash": "25e64aa754c310d45c1e084d574c1bb0"
+}
