@@ -1,0 +1,30 @@
+import Wish from "Wish"
+
+import Study from "Study"
+import Whim from "whim"
+
+
+
+handleFail = (badHandler, f, pair) => pipe(
+  f,
+  Whim.toWish,
+  Wish.mapRej(badHandler),
+)(pair)
+export asyncReportWithHandler = (handler, fn, name, listInOut) => pipe(
+  handleFail(handler),
+  Study.reportAsync($, name, listInOut),
+)(fn)
+export reportAsyncWithHandler = asyncReportWithHandler
+export failWithHandler = (handler, fn, name, listInOut) => pipe(
+  handleFail(handler),
+  Study.asyncFail($, name, listInOut),
+)(fn)
+export failable = (fn, name, listInOut) => pipe(
+  Study.asyncFail($, name, listInOut),
+)(
+  pipe(
+    fn,
+    Whim.toWish,
+    map((_) => {}),
+  ),
+)
