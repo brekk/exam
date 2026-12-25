@@ -19,11 +19,19 @@ hooks = [
   {
     id ="madlib-readme",
     name="madlib readme",
-    entry="pilcrow --input README.md --repo 'brekk/exam' --auto",
+    entry="pilcrow -i README.md --repo brekk/exam --auto",
     language="system",
     files = "README\\.md$|madlib\\.json$",
     verbose=true,
-    pass_filenames = false
+    pass_filenames=false
+  },
+  {
+    id ="version-check",
+    name="ensure project version",
+    entry="make src/Version.mad",
+    language="system",
+    files = "madlib\\.json$",
+    pass_filenames=false
   },
   {
     id ="madlib-test",
