@@ -7,14 +7,14 @@
   },
   "dependencies": [
     {
-      "description": "Study",
+      "description": "study",
       "url": "https://github.com/brekk/study/archive/refs/tags/v0.2.2.zip",
-      "minVersion": "0.2.2"
+      "minVersion": "0.3.0"
     },
     {
       "description": "PartyBus",
-      "url": "https://github.com/brekk/party-bus/archive/refs/tags/v1.0.8.zip",
-      "minVersion": "1.0.8"
+      "url": "https://github.com/brekk/party-bus/archive/refs/tags/v1.0.9.zip",
+      "minVersion": "1.0.9"
     },
     {
       "description": "whim",
